@@ -40,7 +40,9 @@ Unstructured data: data/unstructured_text.json
 
 Images (planned): data/media/
 
+----
 
+Note: Scrapy completes successfully but does not print "Finished", so the test assertion may need adjusting
 
 
 
