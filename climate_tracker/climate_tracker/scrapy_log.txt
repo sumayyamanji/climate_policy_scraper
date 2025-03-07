@@ -1,0 +1,2 @@
+2025-03-06 20:17:44 [INFO] Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:17:44 [INFO] Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit

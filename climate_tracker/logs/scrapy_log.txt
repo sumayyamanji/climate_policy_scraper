@@ -1,0 +1,2088 @@
+2025-03-06 20:42:36 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:42:36 [INFO] scrapy.utils.log: Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 20:42:57 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:42:57 [INFO] scrapy.utils.log: Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 20:43:15 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:43:15 [INFO] scrapy.utils.log: Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 20:43:25 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:43:25 [INFO] scrapy.utils.log: Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 20:44:31 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:44:31 [INFO] scrapy.utils.log: Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 20:44:58 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:44:58 [INFO] scrapy.utils.log: Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 20:45:10 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:45:10 [INFO] scrapy.utils.log: Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 20:52:07 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:52:07 [INFO] scrapy.utils.log: Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 20:53:11 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 20:53:11 [INFO] scrapy.utils.log: Versions: lxml 5.2.1.0, libxml2 2.13.1, cssselect 1.2.0, parsel 1.8.1, w3lib 2.1.2, Twisted 23.10.0, Python 3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:22:19) [Clang 14.0.6 ], pyOpenSSL 24.2.1 (OpenSSL 3.0.15 3 Sep 2024), cryptography 43.0.0, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:10:20 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:10:20 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:10:39 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:10:39 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:10:48 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:10:48 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:13:25 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:13:26 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:13:34 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:13:34 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:16:20 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:16:20 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:16:47 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:16:47 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:18:51 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:18:51 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:18:51 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-06 21:18:51 [INFO] scrapy.extensions.telnet: Telnet Password: 17fa15c47c368e7b
+2025-03-06 21:18:51 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-06 21:18:51 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-06 21:18:52 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-06 21:18:52 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-06 21:18:52 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-06 21:18:52 [INFO] scrapy.core.engine: Spider opened
+2025-03-06 21:18:52 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 21:18:52 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-06 21:19:52 [INFO] scrapy.extensions.logstats: Crawled 1 pages (at 1 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 21:19:55 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/
+2025-03-06 21:19:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/targets/
+2025-03-06 21:20:04 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/policies-action/
+2025-03-06 21:20:07 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/2035-ndc/
+2025-03-06 21:20:10 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/net-zero-targets/
+2025-03-06 21:20:14 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/assumptions/
+2025-03-06 21:20:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/sources/
+2025-03-06 21:20:21 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/
+2025-03-06 21:20:24 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/targets/
+2025-03-06 21:20:28 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/policies-action/
+2025-03-06 21:20:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/2035-ndc/
+2025-03-06 21:20:35 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/net-zero-targets/
+2025-03-06 21:20:39 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/assumptions/
+2025-03-06 21:20:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/sources/
+2025-03-06 21:20:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/
+2025-03-06 21:20:48 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/targets/
+2025-03-06 21:20:52 [INFO] scrapy.extensions.logstats: Crawled 17 pages (at 16 pages/min), scraped 16 items (at 16 items/min)
+2025-03-06 21:21:11 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/policies-action/
+2025-03-06 21:21:15 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/2035-ndc/
+2025-03-06 21:21:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/net-zero-targets/
+2025-03-06 21:21:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/assumptions/
+2025-03-06 21:21:25 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/sources/
+2025-03-06 21:21:25 [INFO] scrapy.core.engine: Closing spider (finished)
+2025-03-06 21:21:25 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: output.json
+2025-03-06 21:21:25 [INFO] scrapy.extensions.feedexport: Stored csv feed (21 items) in: data/country_data.csv
+2025-03-06 21:21:25 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: data/unstructured_text.json
+2025-03-06 21:21:25 [INFO] scrapy.statscollectors: Dumping Scrapy stats:
+{'downloader/request_bytes': 12778,
+ 'downloader/request_count': 43,
+ 'downloader/request_method_count/GET': 43,
+ 'downloader/response_bytes': 336654,
+ 'downloader/response_count': 43,
+ 'downloader/response_status_count/200': 22,
+ 'downloader/response_status_count/301': 21,
+ 'elapsed_time_seconds': 153.111021,
+ 'feedexport/success_count/FileFeedStorage': 3,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 3, 6, 21, 21, 25, 634748, tzinfo=datetime.timezone.utc),
+ 'httpcache/firsthand': 43,
+ 'httpcache/miss': 43,
+ 'httpcache/store': 43,
+ 'httpcompression/response_bytes': 1947958,
+ 'httpcompression/response_count': 21,
+ 'item_scraped_count': 21,
+ 'items_per_minute': None,
+ 'log_count/INFO': 36,
+ 'memusage/max': 61849600,
+ 'memusage/startup': 59572224,
+ 'response_received_count': 22,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/200': 1,
+ 'scheduler/dequeued': 42,
+ 'scheduler/dequeued/memory': 42,
+ 'scheduler/enqueued': 42,
+ 'scheduler/enqueued/memory': 42,
+ 'start_time': datetime.datetime(2025, 3, 6, 21, 18, 52, 523727, tzinfo=datetime.timezone.utc)}
+2025-03-06 21:21:25 [INFO] scrapy.core.engine: Spider closed (finished)
+2025-03-06 21:21:46 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:21:46 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:21:46 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-06 21:21:46 [INFO] scrapy.extensions.telnet: Telnet Password: 36f4e668dd569aac
+2025-03-06 21:21:46 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-06 21:21:46 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-06 21:21:46 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-06 21:21:46 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-06 21:21:46 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-06 21:21:46 [INFO] scrapy.core.engine: Spider opened
+2025-03-06 21:21:46 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 21:21:46 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/targets/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/policies-action/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/2035-ndc/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/net-zero-targets/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/assumptions/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/sources/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/targets/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/policies-action/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/2035-ndc/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/net-zero-targets/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/assumptions/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/sources/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/targets/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/policies-action/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/2035-ndc/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/net-zero-targets/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/assumptions/
+2025-03-06 21:21:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/sources/
+2025-03-06 21:21:46 [INFO] scrapy.core.engine: Closing spider (finished)
+2025-03-06 21:21:46 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: output.json
+2025-03-06 21:21:46 [INFO] scrapy.extensions.feedexport: Stored csv feed (21 items) in: data/country_data.csv
+2025-03-06 21:21:46 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: data/unstructured_text.json
+2025-03-06 21:21:46 [INFO] scrapy.statscollectors: Dumping Scrapy stats:
+{'downloader/request_bytes': 12778,
+ 'downloader/request_count': 43,
+ 'downloader/request_method_count/GET': 43,
+ 'downloader/response_bytes': 336654,
+ 'downloader/response_count': 43,
+ 'downloader/response_status_count/200': 22,
+ 'downloader/response_status_count/301': 21,
+ 'elapsed_time_seconds': 0.282435,
+ 'feedexport/success_count/FileFeedStorage': 3,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 3, 6, 21, 21, 46, 995066, tzinfo=datetime.timezone.utc),
+ 'httpcache/hit': 43,
+ 'httpcompression/response_bytes': 1947958,
+ 'httpcompression/response_count': 21,
+ 'item_scraped_count': 21,
+ 'items_per_minute': None,
+ 'log_count/INFO': 34,
+ 'memusage/max': 60981248,
+ 'memusage/startup': 60981248,
+ 'response_received_count': 22,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/200': 1,
+ 'scheduler/dequeued': 42,
+ 'scheduler/dequeued/memory': 42,
+ 'scheduler/enqueued': 42,
+ 'scheduler/enqueued/memory': 42,
+ 'start_time': datetime.datetime(2025, 3, 6, 21, 21, 46, 712631, tzinfo=datetime.timezone.utc)}
+2025-03-06 21:21:46 [INFO] scrapy.core.engine: Spider closed (finished)
+2025-03-06 21:22:03 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:22:03 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:23:38 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:23:38 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:25:15 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:25:15 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:25:38 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:25:38 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:25:38 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-06 21:25:38 [INFO] scrapy.extensions.telnet: Telnet Password: 8a274030551be3c5
+2025-03-06 21:25:38 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-06 21:25:38 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-06 21:25:39 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-06 21:25:39 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-06 21:25:39 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-06 21:25:39 [INFO] scrapy.core.engine: Spider opened
+2025-03-06 21:25:39 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 21:25:39 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-06 21:26:39 [INFO] scrapy.extensions.logstats: Crawled 1 pages (at 1 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 21:26:44 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/
+2025-03-06 21:26:47 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/targets/
+2025-03-06 21:26:50 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/policies-action/
+2025-03-06 21:26:55 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/2035-ndc/
+2025-03-06 21:26:58 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/net-zero-targets/
+2025-03-06 21:27:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/assumptions/
+2025-03-06 21:27:05 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/sources/
+2025-03-06 21:27:08 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/
+2025-03-06 21:27:12 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/targets/
+2025-03-06 21:27:14 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/policies-action/
+2025-03-06 21:27:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/2035-ndc/
+2025-03-06 21:27:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/net-zero-targets/
+2025-03-06 21:27:25 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/assumptions/
+2025-03-06 21:27:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/sources/
+2025-03-06 21:27:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/
+2025-03-06 21:27:36 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/targets/
+2025-03-06 21:27:39 [INFO] scrapy.extensions.logstats: Crawled 17 pages (at 16 pages/min), scraped 16 items (at 16 items/min)
+2025-03-06 21:27:58 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/policies-action/
+2025-03-06 21:28:03 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/2035-ndc/
+2025-03-06 21:28:06 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/net-zero-targets/
+2025-03-06 21:28:10 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/assumptions/
+2025-03-06 21:28:14 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/sources/
+2025-03-06 21:28:14 [INFO] scrapy.core.engine: Closing spider (finished)
+2025-03-06 21:28:14 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: output.json
+2025-03-06 21:28:14 [INFO] scrapy.extensions.feedexport: Stored csv feed (21 items) in: data/country_data.csv
+2025-03-06 21:28:14 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: data/unstructured_text.json
+2025-03-06 21:28:14 [INFO] scrapy.statscollectors: Dumping Scrapy stats:
+{'downloader/request_bytes': 12778,
+ 'downloader/request_count': 43,
+ 'downloader/request_method_count/GET': 43,
+ 'downloader/response_bytes': 336654,
+ 'downloader/response_count': 43,
+ 'downloader/response_status_count/200': 22,
+ 'downloader/response_status_count/301': 21,
+ 'elapsed_time_seconds': 155.485637,
+ 'feedexport/success_count/FileFeedStorage': 3,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 3, 6, 21, 28, 14, 864817, tzinfo=datetime.timezone.utc),
+ 'httpcache/firsthand': 43,
+ 'httpcache/miss': 43,
+ 'httpcache/store': 43,
+ 'httpcompression/response_bytes': 1947958,
+ 'httpcompression/response_count': 21,
+ 'item_scraped_count': 21,
+ 'items_per_minute': None,
+ 'log_count/INFO': 36,
+ 'memusage/max': 62570496,
+ 'memusage/startup': 59801600,
+ 'response_received_count': 22,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/200': 1,
+ 'scheduler/dequeued': 42,
+ 'scheduler/dequeued/memory': 42,
+ 'scheduler/enqueued': 42,
+ 'scheduler/enqueued/memory': 42,
+ 'start_time': datetime.datetime(2025, 3, 6, 21, 25, 39, 379180, tzinfo=datetime.timezone.utc)}
+2025-03-06 21:28:14 [INFO] scrapy.core.engine: Spider closed (finished)
+2025-03-06 21:29:21 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:29:21 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:29:21 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-06 21:29:21 [INFO] scrapy.extensions.telnet: Telnet Password: fc21f916269f075d
+2025-03-06 21:29:21 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-06 21:29:21 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-06 21:29:21 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-06 21:29:21 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-06 21:29:21 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-06 21:29:21 [INFO] scrapy.core.engine: Spider opened
+2025-03-06 21:29:21 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 21:29:21 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/targets/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/policies-action/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/2035-ndc/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/net-zero-targets/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/assumptions/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/sources/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/targets/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/policies-action/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/2035-ndc/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/net-zero-targets/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/assumptions/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/sources/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/targets/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/policies-action/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/2035-ndc/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/net-zero-targets/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/assumptions/
+2025-03-06 21:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/sources/
+2025-03-06 21:29:22 [INFO] scrapy.core.engine: Closing spider (finished)
+2025-03-06 21:29:22 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: output.json
+2025-03-06 21:29:22 [INFO] scrapy.extensions.feedexport: Stored csv feed (21 items) in: data/country_data.csv
+2025-03-06 21:29:22 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: data/unstructured_text.json
+2025-03-06 21:29:22 [INFO] scrapy.statscollectors: Dumping Scrapy stats:
+{'downloader/request_bytes': 12778,
+ 'downloader/request_count': 43,
+ 'downloader/request_method_count/GET': 43,
+ 'downloader/response_bytes': 336654,
+ 'downloader/response_count': 43,
+ 'downloader/response_status_count/200': 22,
+ 'downloader/response_status_count/301': 21,
+ 'elapsed_time_seconds': 0.282593,
+ 'feedexport/success_count/FileFeedStorage': 3,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 3, 6, 21, 29, 22, 178001, tzinfo=datetime.timezone.utc),
+ 'httpcache/hit': 43,
+ 'httpcompression/response_bytes': 1947958,
+ 'httpcompression/response_count': 21,
+ 'item_scraped_count': 21,
+ 'items_per_minute': None,
+ 'log_count/INFO': 34,
+ 'memusage/max': 60686336,
+ 'memusage/startup': 60686336,
+ 'response_received_count': 22,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/200': 1,
+ 'scheduler/dequeued': 42,
+ 'scheduler/dequeued/memory': 42,
+ 'scheduler/enqueued': 42,
+ 'scheduler/enqueued/memory': 42,
+ 'start_time': datetime.datetime(2025, 3, 6, 21, 29, 21, 895408, tzinfo=datetime.timezone.utc)}
+2025-03-06 21:29:22 [INFO] scrapy.core.engine: Spider closed (finished)
+2025-03-06 21:29:29 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:29:29 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:29:29 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-06 21:29:29 [INFO] scrapy.extensions.telnet: Telnet Password: cd0a131b38fcf4f7
+2025-03-06 21:29:29 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-06 21:29:29 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-06 21:29:29 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-06 21:29:29 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-06 21:29:29 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-06 21:29:29 [INFO] scrapy.core.engine: Spider opened
+2025-03-06 21:29:29 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 21:29:29 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/targets/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/policies-action/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/2035-ndc/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/net-zero-targets/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/assumptions/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/sources/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/targets/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/policies-action/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/2035-ndc/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/net-zero-targets/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/assumptions/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/sources/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/targets/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/policies-action/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/2035-ndc/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/net-zero-targets/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/assumptions/
+2025-03-06 21:29:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/sources/
+2025-03-06 21:29:29 [INFO] scrapy.core.engine: Closing spider (finished)
+2025-03-06 21:29:29 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: output.json
+2025-03-06 21:29:29 [INFO] scrapy.extensions.feedexport: Stored csv feed (21 items) in: data/country_data.csv
+2025-03-06 21:29:29 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: data/unstructured_text.json
+2025-03-06 21:29:29 [INFO] scrapy.statscollectors: Dumping Scrapy stats:
+{'downloader/request_bytes': 12778,
+ 'downloader/request_count': 43,
+ 'downloader/request_method_count/GET': 43,
+ 'downloader/response_bytes': 336654,
+ 'downloader/response_count': 43,
+ 'downloader/response_status_count/200': 22,
+ 'downloader/response_status_count/301': 21,
+ 'elapsed_time_seconds': 0.288653,
+ 'feedexport/success_count/FileFeedStorage': 3,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 3, 6, 21, 29, 29, 417630, tzinfo=datetime.timezone.utc),
+ 'httpcache/hit': 43,
+ 'httpcompression/response_bytes': 1947958,
+ 'httpcompression/response_count': 21,
+ 'item_scraped_count': 21,
+ 'items_per_minute': None,
+ 'log_count/INFO': 34,
+ 'memusage/max': 60506112,
+ 'memusage/startup': 60506112,
+ 'response_received_count': 22,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/200': 1,
+ 'scheduler/dequeued': 42,
+ 'scheduler/dequeued/memory': 42,
+ 'scheduler/enqueued': 42,
+ 'scheduler/enqueued/memory': 42,
+ 'start_time': datetime.datetime(2025, 3, 6, 21, 29, 29, 128977, tzinfo=datetime.timezone.utc)}
+2025-03-06 21:29:29 [INFO] scrapy.core.engine: Spider closed (finished)
+2025-03-06 21:29:33 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:29:33 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:29:38 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 21:29:38 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 21:29:38 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-06 21:29:38 [INFO] scrapy.extensions.telnet: Telnet Password: a7ef61205318dae4
+2025-03-06 21:29:38 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-06 21:29:38 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-06 21:29:38 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-06 21:29:38 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-06 21:29:38 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-06 21:29:38 [INFO] scrapy.core.engine: Spider opened
+2025-03-06 21:29:38 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 21:29:38 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/targets/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/policies-action/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/2035-ndc/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/net-zero-targets/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/assumptions/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/sources/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/targets/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/policies-action/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/2035-ndc/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/net-zero-targets/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/assumptions/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/sources/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/targets/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/policies-action/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/2035-ndc/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/net-zero-targets/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/assumptions/
+2025-03-06 21:29:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/sources/
+2025-03-06 21:29:38 [INFO] scrapy.core.engine: Closing spider (finished)
+2025-03-06 21:29:38 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: output.json
+2025-03-06 21:29:38 [INFO] scrapy.extensions.feedexport: Stored csv feed (21 items) in: data/country_data.csv
+2025-03-06 21:29:38 [INFO] scrapy.extensions.feedexport: Stored json feed (21 items) in: data/unstructured_text.json
+2025-03-06 21:29:38 [INFO] scrapy.statscollectors: Dumping Scrapy stats:
+{'downloader/request_bytes': 12778,
+ 'downloader/request_count': 43,
+ 'downloader/request_method_count/GET': 43,
+ 'downloader/response_bytes': 336654,
+ 'downloader/response_count': 43,
+ 'downloader/response_status_count/200': 22,
+ 'downloader/response_status_count/301': 21,
+ 'elapsed_time_seconds': 0.277409,
+ 'feedexport/success_count/FileFeedStorage': 3,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 3, 6, 21, 29, 38, 810569, tzinfo=datetime.timezone.utc),
+ 'httpcache/hit': 43,
+ 'httpcompression/response_bytes': 1947958,
+ 'httpcompression/response_count': 21,
+ 'item_scraped_count': 21,
+ 'items_per_minute': None,
+ 'log_count/INFO': 34,
+ 'memusage/max': 61358080,
+ 'memusage/startup': 61358080,
+ 'response_received_count': 22,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/200': 1,
+ 'scheduler/dequeued': 42,
+ 'scheduler/dequeued/memory': 42,
+ 'scheduler/enqueued': 42,
+ 'scheduler/enqueued/memory': 42,
+ 'start_time': datetime.datetime(2025, 3, 6, 21, 29, 38, 533160, tzinfo=datetime.timezone.utc)}
+2025-03-06 21:29:38 [INFO] scrapy.core.engine: Spider closed (finished)
+2025-03-06 22:23:06 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 22:23:06 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 22:59:20 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 22:59:20 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 22:59:20 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-06 22:59:20 [INFO] scrapy.extensions.telnet: Telnet Password: fef4c3375e59c8e0
+2025-03-06 22:59:20 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-06 22:59:20 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-06 22:59:20 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-06 22:59:20 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-06 22:59:20 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-06 22:59:20 [INFO] scrapy.core.engine: Spider opened
+2025-03-06 22:59:20 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 22:59:20 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-06 23:00:20 [INFO] scrapy.extensions.logstats: Crawled 1 pages (at 1 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 23:00:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/
+2025-03-06 23:01:04 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/targets/
+2025-03-06 23:01:08 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/policies-action/
+2025-03-06 23:01:12 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/argentina/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:01:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/net-zero-targets/
+2025-03-06 23:01:20 [INFO] scrapy.extensions.logstats: Crawled 6 pages (at 5 pages/min), scraped 4 items (at 4 items/min)
+2025-03-06 23:01:21 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/assumptions/
+2025-03-06 23:01:24 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/sources/
+2025-03-06 23:01:28 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/
+2025-03-06 23:01:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/targets/
+2025-03-06 23:01:35 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/policies-action/
+2025-03-06 23:01:40 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/2035-ndc/
+2025-03-06 23:01:44 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/net-zero-targets/
+2025-03-06 23:01:48 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/assumptions/
+2025-03-06 23:01:51 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/sources/
+2025-03-06 23:01:55 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/
+2025-03-06 23:01:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/targets/
+2025-03-06 23:06:42 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 23:06:42 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 23:06:48 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 23:06:48 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 23:07:00 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 23:07:00 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 23:07:00 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-06 23:07:00 [INFO] scrapy.extensions.telnet: Telnet Password: 6dbf476b2a4787c8
+2025-03-06 23:07:00 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-06 23:07:00 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-06 23:07:00 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-06 23:07:00 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-06 23:07:00 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-06 23:07:00 [INFO] scrapy.core.engine: Spider opened
+2025-03-06 23:07:00 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 23:07:00 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/targets/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/policies-action/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/net-zero-targets/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/assumptions/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/sources/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/targets/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/policies-action/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/2035-ndc/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/net-zero-targets/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/assumptions/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/sources/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/
+2025-03-06 23:07:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/targets/
+2025-03-06 23:07:01 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/argentina/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:07:07 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/policies-action/
+2025-03-06 23:07:12 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/bhutan/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:07:14 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/net-zero-targets/
+2025-03-06 23:08:00 [INFO] scrapy.extensions.logstats: Crawled 20 pages (at 20 pages/min), scraped 17 items (at 17 items/min)
+2025-03-06 23:08:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/assumptions/
+2025-03-06 23:08:23 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/sources/
+2025-03-06 23:08:26 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/
+2025-03-06 23:08:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/targets/
+2025-03-06 23:08:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/policies-action/
+2025-03-06 23:08:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/2035-ndc/
+2025-03-06 23:08:41 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/net-zero-targets/
+2025-03-06 23:08:45 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/assumptions/
+2025-03-06 23:08:49 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/sources/
+2025-03-06 23:08:53 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/
+2025-03-06 23:08:57 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/targets/
+2025-03-06 23:09:00 [INFO] scrapy.extensions.logstats: Crawled 32 pages (at 12 pages/min), scraped 28 items (at 11 items/min)
+2025-03-06 23:09:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/policies-action/
+2025-03-06 23:09:04 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/2035-ndc/
+2025-03-06 23:09:07 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/net-zero-targets/
+2025-03-06 23:09:10 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/assumptions/
+2025-03-06 23:09:14 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/sources/
+2025-03-06 23:10:31 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 23:10:31 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 23:11:37 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-06 23:11:37 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-06 23:11:37 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-06 23:11:37 [INFO] scrapy.extensions.telnet: Telnet Password: 50743093fa7be73e
+2025-03-06 23:11:37 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-06 23:11:37 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-06 23:11:37 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-06 23:11:37 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-06 23:11:37 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-06 23:11:37 [INFO] scrapy.core.engine: Spider opened
+2025-03-06 23:11:37 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-06 23:11:37 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/policies-action/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/net-zero-targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/assumptions/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/sources/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/policies-action/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/2035-ndc/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/net-zero-targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/assumptions/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/sources/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/policies-action/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/net-zero-targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/assumptions/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/sources/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/policies-action/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/2035-ndc/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/net-zero-targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/assumptions/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/sources/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/policies-action/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/2035-ndc/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/net-zero-targets/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/assumptions/
+2025-03-06 23:11:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/sources/
+2025-03-06 23:11:37 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/argentina/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:11:44 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/bhutan/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:11:51 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/
+2025-03-06 23:11:55 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/targets/
+2025-03-06 23:11:58 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/policies-action/
+2025-03-06 23:12:37 [INFO] scrapy.extensions.logstats: Crawled 39 pages (at 39 pages/min), scraped 36 items (at 36 items/min)
+2025-03-06 23:12:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/2035-ndc/
+2025-03-06 23:13:03 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/net-zero-targets/
+2025-03-06 23:13:07 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/assumptions/
+2025-03-06 23:13:12 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/sources/
+2025-03-06 23:13:16 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/
+2025-03-06 23:13:20 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/targets/
+2025-03-06 23:13:23 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/policies-action/
+2025-03-06 23:13:28 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/2035-ndc/
+2025-03-06 23:13:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/net-zero-targets/
+2025-03-06 23:13:36 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/assumptions/
+2025-03-06 23:13:37 [INFO] scrapy.extensions.logstats: Crawled 49 pages (at 10 pages/min), scraped 46 items (at 10 items/min)
+2025-03-06 23:13:39 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/sources/
+2025-03-06 23:13:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/
+2025-03-06 23:13:47 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/targets/
+2025-03-06 23:13:52 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/policies-action/
+2025-03-06 23:13:54 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/2035-ndc/
+2025-03-06 23:13:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/net-zero-targets/
+2025-03-06 23:14:37 [INFO] scrapy.extensions.logstats: Crawled 55 pages (at 6 pages/min), scraped 52 items (at 6 items/min)
+2025-03-06 23:14:58 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/assumptions/
+2025-03-06 23:15:02 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/sources/
+2025-03-06 23:15:06 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/
+2025-03-06 23:15:09 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/targets/
+2025-03-06 23:15:13 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/policies-action/
+2025-03-06 23:15:16 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/2035-ndc/
+2025-03-06 23:15:20 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/net-zero-targets/
+2025-03-06 23:15:23 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/assumptions/
+2025-03-06 23:15:27 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/sources/
+2025-03-06 23:15:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/
+2025-03-06 23:15:35 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/targets/
+2025-03-06 23:15:37 [INFO] scrapy.extensions.logstats: Crawled 66 pages (at 11 pages/min), scraped 63 items (at 11 items/min)
+2025-03-06 23:15:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/policies-action/
+2025-03-06 23:15:41 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/2035-ndc/
+2025-03-06 23:15:45 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/net-zero-targets/
+2025-03-06 23:15:47 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/assumptions/
+2025-03-06 23:15:50 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/sources/
+2025-03-06 23:16:37 [INFO] scrapy.extensions.logstats: Crawled 71 pages (at 5 pages/min), scraped 68 items (at 5 items/min)
+2025-03-06 23:16:54 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/
+2025-03-06 23:16:58 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/targets/
+2025-03-06 23:17:02 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/policies-action/
+2025-03-06 23:17:06 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/2035-ndc/
+2025-03-06 23:17:10 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/net-zero-targets/
+2025-03-06 23:17:13 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/assumptions/
+2025-03-06 23:17:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/sources/
+2025-03-06 23:17:21 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/
+2025-03-06 23:17:24 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/targets/
+2025-03-06 23:17:28 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/policies-action/
+2025-03-06 23:17:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/2035-ndc/
+2025-03-06 23:17:37 [INFO] scrapy.extensions.logstats: Crawled 82 pages (at 11 pages/min), scraped 79 items (at 11 items/min)
+2025-03-06 23:17:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/net-zero-targets/
+2025-03-06 23:17:41 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/assumptions/
+2025-03-06 23:17:45 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/sources/
+2025-03-06 23:17:47 [INFO] root: Processing page: https://climateactiontracker.org/countries/gabon/
+2025-03-06 23:17:51 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/targets/>: HTTP status code is not handled or not allowed
+2025-03-06 23:18:37 [INFO] scrapy.extensions.logstats: Crawled 87 pages (at 5 pages/min), scraped 83 items (at 4 items/min)
+2025-03-06 23:18:51 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/policies-action/>: HTTP status code is not handled or not allowed
+2025-03-06 23:18:55 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:19:00 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/net-zero-targets/>: HTTP status code is not handled or not allowed
+2025-03-06 23:19:04 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/assumptions/>: HTTP status code is not handled or not allowed
+2025-03-06 23:19:07 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/sources/>: HTTP status code is not handled or not allowed
+2025-03-06 23:19:10 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/
+2025-03-06 23:19:13 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/targets/
+2025-03-06 23:19:16 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/policies-action/
+2025-03-06 23:19:20 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/germany/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:19:24 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/net-zero-targets/
+2025-03-06 23:19:28 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/assumptions/
+2025-03-06 23:19:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/sources/
+2025-03-06 23:19:37 [INFO] scrapy.extensions.logstats: Crawled 100 pages (at 13 pages/min), scraped 89 items (at 6 items/min)
+2025-03-06 23:19:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/
+2025-03-06 23:19:40 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/targets/
+2025-03-06 23:19:44 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/policies-action/
+2025-03-06 23:19:47 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/2035-ndc/
+2025-03-06 23:20:37 [INFO] scrapy.extensions.logstats: Crawled 103 pages (at 3 pages/min), scraped 93 items (at 4 items/min)
+2025-03-06 23:20:48 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/net-zero-targets/
+2025-03-06 23:20:52 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/assumptions/
+2025-03-06 23:20:57 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/sources/
+2025-03-06 23:21:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/
+2025-03-06 23:21:03 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/targets/
+2025-03-06 23:21:07 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/policies-action/
+2025-03-06 23:21:12 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/2035-ndc/
+2025-03-06 23:21:16 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/net-zero-targets/
+2025-03-06 23:21:20 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/assumptions/
+2025-03-06 23:21:25 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/sources/
+2025-03-06 23:21:29 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/
+2025-03-06 23:21:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/targets/
+2025-03-06 23:21:36 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/policies-action/
+2025-03-06 23:21:37 [INFO] scrapy.extensions.logstats: Crawled 116 pages (at 13 pages/min), scraped 106 items (at 13 items/min)
+2025-03-06 23:21:41 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/2035-ndc/
+2025-03-06 23:21:45 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/net-zero-targets/
+2025-03-06 23:21:49 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/assumptions/
+2025-03-06 23:22:37 [INFO] scrapy.extensions.logstats: Crawled 119 pages (at 3 pages/min), scraped 109 items (at 3 items/min)
+2025-03-06 23:22:52 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/sources/
+2025-03-06 23:22:55 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/
+2025-03-06 23:22:58 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/targets/
+2025-03-06 23:23:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/policies-action/
+2025-03-06 23:23:05 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/2035-ndc/
+2025-03-06 23:23:10 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/net-zero-targets/
+2025-03-06 23:23:14 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/assumptions/
+2025-03-06 23:23:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/sources/
+2025-03-06 23:23:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/
+2025-03-06 23:23:26 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/targets/
+2025-03-06 23:23:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/policies-action/
+2025-03-06 23:23:34 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/kazakhstan/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:23:37 [INFO] scrapy.extensions.logstats: Crawled 131 pages (at 12 pages/min), scraped 120 items (at 11 items/min)
+2025-03-06 23:23:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/net-zero-targets/
+2025-03-06 23:23:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/assumptions/
+2025-03-06 23:23:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/sources/
+2025-03-06 23:23:50 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/
+2025-03-06 23:24:37 [INFO] scrapy.extensions.logstats: Crawled 135 pages (at 4 pages/min), scraped 124 items (at 4 items/min)
+2025-03-06 23:24:50 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/targets/
+2025-03-06 23:24:52 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/policies-action/
+2025-03-06 23:24:57 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/2035-ndc/
+2025-03-06 23:25:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/net-zero-targets/
+2025-03-06 23:25:05 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/assumptions/
+2025-03-06 23:25:08 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/sources/
+2025-03-06 23:25:12 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/
+2025-03-06 23:25:14 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/targets/
+2025-03-06 23:25:16 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/policies-action/
+2025-03-06 23:25:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/2035-ndc/
+2025-03-06 23:25:21 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/net-zero-targets/
+2025-03-06 23:25:25 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/assumptions/
+2025-03-06 23:25:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/sources/
+2025-03-06 23:25:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/
+2025-03-06 23:25:37 [INFO] scrapy.extensions.logstats: Crawled 149 pages (at 14 pages/min), scraped 138 items (at 14 items/min)
+2025-03-06 23:25:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/targets/
+2025-03-06 23:25:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/policies-action/
+2025-03-06 23:26:37 [INFO] scrapy.extensions.logstats: Crawled 151 pages (at 2 pages/min), scraped 140 items (at 2 items/min)
+2025-03-06 23:26:44 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/2035-ndc/
+2025-03-06 23:26:48 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/net-zero-targets/
+2025-03-06 23:26:52 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/assumptions/
+2025-03-06 23:26:57 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/sources/
+2025-03-06 23:27:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/
+2025-03-06 23:27:04 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/targets/
+2025-03-06 23:27:07 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/policies-action/
+2025-03-06 23:27:10 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/nepal/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:27:13 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/net-zero-targets/
+2025-03-06 23:27:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/assumptions/
+2025-03-06 23:27:21 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/sources/
+2025-03-06 23:27:25 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/
+2025-03-06 23:27:28 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/targets/
+2025-03-06 23:27:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/policies-action/
+2025-03-06 23:27:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/2035-ndc/
+2025-03-06 23:27:37 [INFO] scrapy.extensions.logstats: Crawled 166 pages (at 15 pages/min), scraped 154 items (at 14 items/min)
+2025-03-06 23:27:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/net-zero-targets/
+2025-03-06 23:28:37 [INFO] scrapy.extensions.logstats: Crawled 167 pages (at 1 pages/min), scraped 155 items (at 1 items/min)
+2025-03-06 23:28:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/assumptions/
+2025-03-06 23:28:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/sources/
+2025-03-06 23:28:45 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/
+2025-03-06 23:28:50 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/targets/
+2025-03-06 23:28:52 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/policies-action/
+2025-03-06 23:28:56 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/2035-ndc/
+2025-03-06 23:29:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/net-zero-targets/
+2025-03-06 23:29:04 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/assumptions/
+2025-03-06 23:29:08 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/sources/
+2025-03-06 23:29:11 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/
+2025-03-06 23:29:15 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/targets/
+2025-03-06 23:29:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/policies-action/
+2025-03-06 23:29:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/2035-ndc/
+2025-03-06 23:29:24 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/net-zero-targets/
+2025-03-06 23:29:28 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/assumptions/
+2025-03-06 23:29:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/sources/
+2025-03-06 23:29:37 [INFO] scrapy.extensions.logstats: Crawled 183 pages (at 16 pages/min), scraped 171 items (at 16 items/min)
+2025-03-06 23:30:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/
+2025-03-06 23:30:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/targets/
+2025-03-06 23:30:37 [INFO] scrapy.extensions.logstats: Crawled 185 pages (at 2 pages/min), scraped 173 items (at 2 items/min)
+2025-03-06 23:30:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/policies-action/
+2025-03-06 23:30:41 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/2035-ndc/
+2025-03-06 23:30:45 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/net-zero-targets/
+2025-03-06 23:30:49 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/assumptions/
+2025-03-06 23:30:52 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/sources/
+2025-03-06 23:30:55 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/
+2025-03-06 23:31:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/targets/
+2025-03-06 23:31:04 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/policies-action/
+2025-03-06 23:31:08 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/2035-ndc/
+2025-03-06 23:31:13 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/net-zero-targets/
+2025-03-06 23:31:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/assumptions/
+2025-03-06 23:31:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/sources/
+2025-03-06 23:31:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/
+2025-03-06 23:31:26 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/targets/
+2025-03-06 23:31:37 [INFO] scrapy.extensions.logstats: Crawled 199 pages (at 14 pages/min), scraped 187 items (at 14 items/min)
+2025-03-06 23:32:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/policies-action/
+2025-03-06 23:32:36 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/2035-ndc/
+2025-03-06 23:32:37 [INFO] scrapy.extensions.logstats: Crawled 201 pages (at 2 pages/min), scraped 189 items (at 2 items/min)
+2025-03-06 23:32:38 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/net-zero-targets/
+2025-03-06 23:32:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/assumptions/
+2025-03-06 23:32:47 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/sources/
+2025-03-06 23:32:50 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/
+2025-03-06 23:32:55 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/targets/
+2025-03-06 23:32:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/policies-action/
+2025-03-06 23:33:02 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/2035-ndc/
+2025-03-06 23:33:06 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/net-zero-targets/
+2025-03-06 23:33:10 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/assumptions/
+2025-03-06 23:33:14 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/sources/
+2025-03-06 23:33:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/
+2025-03-06 23:33:21 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/targets/
+2025-03-06 23:33:25 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/policies-action/
+2025-03-06 23:33:28 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/2035-ndc/
+2025-03-06 23:33:37 [INFO] scrapy.extensions.logstats: Crawled 215 pages (at 14 pages/min), scraped 203 items (at 14 items/min)
+2025-03-06 23:34:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/net-zero-targets/
+2025-03-06 23:34:37 [INFO] scrapy.extensions.logstats: Crawled 216 pages (at 1 pages/min), scraped 204 items (at 1 items/min)
+2025-03-06 23:34:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/assumptions/
+2025-03-06 23:34:41 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/sources/
+2025-03-06 23:34:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/
+2025-03-06 23:34:45 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/targets/
+2025-03-06 23:34:48 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/policies-action/
+2025-03-06 23:34:52 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/2035-ndc/
+2025-03-06 23:34:56 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/net-zero-targets/
+2025-03-06 23:34:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/assumptions/
+2025-03-06 23:35:03 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/sources/
+2025-03-06 23:35:08 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/
+2025-03-06 23:35:12 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/targets/
+2025-03-06 23:35:15 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/policies-action/
+2025-03-06 23:35:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/2035-ndc/
+2025-03-06 23:35:21 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/net-zero-targets/
+2025-03-06 23:35:25 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/assumptions/
+2025-03-06 23:35:37 [INFO] scrapy.extensions.logstats: Crawled 231 pages (at 15 pages/min), scraped 219 items (at 15 items/min)
+2025-03-06 23:36:24 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/sources/
+2025-03-06 23:36:28 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/
+2025-03-06 23:36:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/targets/
+2025-03-06 23:36:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/policies-action/
+2025-03-06 23:36:37 [INFO] scrapy.extensions.logstats: Crawled 235 pages (at 4 pages/min), scraped 223 items (at 4 items/min)
+2025-03-06 23:36:40 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/2035-ndc/
+2025-03-06 23:36:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/net-zero-targets/
+2025-03-06 23:36:46 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/assumptions/
+2025-03-06 23:36:49 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/sources/
+2025-03-06 23:36:52 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/
+2025-03-06 23:36:55 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/targets/
+2025-03-06 23:36:58 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/policies-action/
+2025-03-06 23:37:01 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/2035-ndc/
+2025-03-06 23:37:05 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/net-zero-targets/
+2025-03-06 23:37:09 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/assumptions/
+2025-03-06 23:37:12 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/sources/
+2025-03-06 23:37:16 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/
+2025-03-06 23:37:37 [INFO] scrapy.extensions.logstats: Crawled 247 pages (at 12 pages/min), scraped 235 items (at 12 items/min)
+2025-03-06 23:38:22 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/targets/
+2025-03-06 23:38:26 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/policies-action/
+2025-03-06 23:38:30 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gambia/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:38:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/net-zero-targets/
+2025-03-06 23:38:37 [INFO] scrapy.extensions.logstats: Crawled 251 pages (at 4 pages/min), scraped 238 items (at 3 items/min)
+2025-03-06 23:38:37 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/assumptions/
+2025-03-06 23:38:40 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/sources/
+2025-03-06 23:38:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/
+2025-03-06 23:38:47 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/targets/
+2025-03-06 23:38:50 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/policies-action/
+2025-03-06 23:38:54 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/2035-ndc/
+2025-03-06 23:38:58 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/net-zero-targets/
+2025-03-06 23:38:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/assumptions/
+2025-03-06 23:38:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/
+2025-03-06 23:38:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/targets/
+2025-03-06 23:38:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/policies-action/
+2025-03-06 23:38:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/2035-ndc/
+2025-03-06 23:38:59 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/net-zero-targets/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/assumptions/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/sources/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/targets/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/policies-action/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/2035-ndc/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/net-zero-targets/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/assumptions/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/sources/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/targets/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/policies-action/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/2035-ndc/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/net-zero-targets/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/assumptions/
+2025-03-06 23:39:00 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/sources/
+2025-03-06 23:39:03 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/sources/
+2025-03-06 23:39:08 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/
+2025-03-06 23:39:11 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/targets/
+2025-03-06 23:39:15 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/policies-action/
+2025-03-06 23:39:37 [INFO] scrapy.extensions.logstats: Crawled 284 pages (at 33 pages/min), scraped 271 items (at 33 items/min)
+2025-03-06 23:40:03 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/2035-ndc/
+2025-03-06 23:40:06 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/net-zero-targets/
+2025-03-06 23:40:10 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/assumptions/
+2025-03-06 23:40:14 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/sources/
+2025-03-06 23:40:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/ukraine/
+2025-03-06 23:40:22 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/targets/>: HTTP status code is not handled or not allowed
+2025-03-06 23:40:26 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/policies-action/>: HTTP status code is not handled or not allowed
+2025-03-06 23:40:31 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-06 23:40:35 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/net-zero-targets/>: HTTP status code is not handled or not allowed
+2025-03-06 23:40:37 [INFO] scrapy.extensions.logstats: Crawled 293 pages (at 9 pages/min), scraped 276 items (at 5 items/min)
+2025-03-06 23:40:39 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/assumptions/>: HTTP status code is not handled or not allowed
+2025-03-06 23:40:44 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/sources/>: HTTP status code is not handled or not allowed
+2025-03-06 23:40:44 [INFO] scrapy.core.engine: Closing spider (finished)
+2025-03-06 23:40:44 [INFO] scrapy.extensions.feedexport: Stored json feed (276 items) in: data/unstructured_text.json
+2025-03-06 23:40:44 [INFO] scrapy.extensions.feedexport: Stored csv feed (276 items) in: data/country_data.csv
+2025-03-06 23:40:44 [INFO] scrapy.statscollectors: Dumping Scrapy stats:
+{'downloader/request_bytes': 177075,
+ 'downloader/request_count': 589,
+ 'downloader/request_method_count/GET': 589,
+ 'downloader/response_bytes': 3930276,
+ 'downloader/response_count': 589,
+ 'downloader/response_status_count/200': 277,
+ 'downloader/response_status_count/301': 294,
+ 'downloader/response_status_count/404': 18,
+ 'elapsed_time_seconds': 1746.818778,
+ 'feedexport/success_count/FileFeedStorage': 2,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 3, 6, 23, 40, 44, 94724, tzinfo=datetime.timezone.utc),
+ 'httpcache/firsthand': 475,
+ 'httpcache/hit': 114,
+ 'httpcache/miss': 475,
+ 'httpcache/store': 457,
+ 'httpcache/uncacheable': 18,
+ 'httpcompression/response_bytes': 23238764,
+ 'httpcompression/response_count': 294,
+ 'httperror/response_ignored_count': 18,
+ 'httperror/response_ignored_status_count/404': 18,
+ 'item_scraped_count': 276,
+ 'items_per_minute': None,
+ 'log_count/INFO': 335,
+ 'memusage/max': 91078656,
+ 'memusage/startup': 60997632,
+ 'response_received_count': 295,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/200': 1,
+ 'scheduler/dequeued': 588,
+ 'scheduler/dequeued/memory': 588,
+ 'scheduler/enqueued': 588,
+ 'scheduler/enqueued/memory': 588,
+ 'start_time': datetime.datetime(2025, 3, 6, 23, 11, 37, 275946, tzinfo=datetime.timezone.utc)}
+2025-03-06 23:40:44 [INFO] scrapy.core.engine: Spider closed (finished)
+2025-03-07 00:12:17 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-07 00:12:17 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-07 00:12:17 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-07 00:12:17 [INFO] scrapy.extensions.telnet: Telnet Password: 8ca83ee4c109579e
+2025-03-07 00:12:17 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-07 00:12:17 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-07 00:12:17 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-07 00:12:17 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-07 00:12:17 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-07 00:12:17 [INFO] scrapy.core.engine: Spider opened
+2025-03-07 00:12:17 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-07 00:12:17 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/policies-action/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/net-zero-targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/assumptions/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/sources/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/policies-action/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/2035-ndc/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/net-zero-targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/assumptions/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/sources/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/policies-action/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/net-zero-targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/assumptions/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/sources/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/policies-action/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/2035-ndc/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/net-zero-targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/assumptions/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/sources/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/policies-action/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/2035-ndc/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/net-zero-targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/assumptions/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/sources/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/policies-action/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/2035-ndc/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/net-zero-targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/assumptions/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/sources/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/policies-action/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/2035-ndc/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/net-zero-targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/assumptions/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/sources/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/policies-action/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/2035-ndc/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/net-zero-targets/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/assumptions/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/sources/
+2025-03-07 00:12:17 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/2035-ndc/
+2025-03-07 00:12:18 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/argentina/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/gabon/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/policies-action/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/2035-ndc/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/net-zero-targets/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/assumptions/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/sources/
+2025-03-07 00:12:18 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/policies-action/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/2035-ndc/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/net-zero-targets/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/assumptions/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/sources/
+2025-03-07 00:12:19 [INFO] root: Processing page: https://climateactiontracker.org/countries/ukraine/
+2025-03-07 00:12:24 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/bhutan/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:12:30 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/targets/>: HTTP status code is not handled or not allowed
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/targets/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/policies-action/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/2035-ndc/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/net-zero-targets/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/assumptions/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/sources/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/targets/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/policies-action/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/2035-ndc/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/net-zero-targets/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/assumptions/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/sources/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/targets/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/policies-action/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/2035-ndc/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/net-zero-targets/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/assumptions/
+2025-03-07 00:12:30 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/sources/
+2025-03-07 00:12:37 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/policies-action/>: HTTP status code is not handled or not allowed
+2025-03-07 00:12:44 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:12:51 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/net-zero-targets/>: HTTP status code is not handled or not allowed
+2025-03-07 00:12:55 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/assumptions/>: HTTP status code is not handled or not allowed
+2025-03-07 00:12:59 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/sources/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:03 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/germany/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:09 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/kazakhstan/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:13 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/nepal/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:17 [INFO] scrapy.extensions.logstats: Crawled 288 pages (at 288 pages/min), scraped 276 items (at 276 items/min)
+2025-03-07 00:13:19 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gambia/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:25 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/targets/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:30 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/policies-action/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:36 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:43 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/net-zero-targets/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:50 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/assumptions/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:56 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/sources/>: HTTP status code is not handled or not allowed
+2025-03-07 00:13:56 [INFO] scrapy.core.engine: Closing spider (finished)
+2025-03-07 00:13:56 [INFO] scrapy.extensions.feedexport: Stored csv feed (276 items) in: data/structured_data.csv
+2025-03-07 00:13:56 [INFO] scrapy.extensions.feedexport: Stored csv feed (276 items) in: data/country_data.csv
+2025-03-07 00:13:56 [INFO] scrapy.extensions.feedexport: Stored json feed (276 items) in: data/unstructured_text.json
+2025-03-07 00:13:56 [INFO] scrapy.statscollectors: Dumping Scrapy stats:
+{'downloader/request_bytes': 177075,
+ 'downloader/request_count': 589,
+ 'downloader/request_method_count/GET': 589,
+ 'downloader/response_bytes': 3930276,
+ 'downloader/response_count': 589,
+ 'downloader/response_status_count/200': 277,
+ 'downloader/response_status_count/301': 294,
+ 'downloader/response_status_count/404': 18,
+ 'elapsed_time_seconds': 98.787226,
+ 'feedexport/success_count/FileFeedStorage': 3,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 3, 7, 0, 13, 56, 251654, tzinfo=datetime.timezone.utc),
+ 'httpcache/firsthand': 18,
+ 'httpcache/hit': 571,
+ 'httpcache/miss': 18,
+ 'httpcache/uncacheable': 18,
+ 'httpcompression/response_bytes': 23238764,
+ 'httpcompression/response_count': 294,
+ 'httperror/response_ignored_count': 18,
+ 'httperror/response_ignored_status_count/404': 18,
+ 'item_scraped_count': 276,
+ 'items_per_minute': None,
+ 'log_count/INFO': 308,
+ 'memusage/max': 140754944,
+ 'memusage/startup': 61095936,
+ 'response_received_count': 295,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/200': 1,
+ 'scheduler/dequeued': 588,
+ 'scheduler/dequeued/memory': 588,
+ 'scheduler/enqueued': 588,
+ 'scheduler/enqueued/memory': 588,
+ 'start_time': datetime.datetime(2025, 3, 7, 0, 12, 17, 464428, tzinfo=datetime.timezone.utc)}
+2025-03-07 00:13:56 [INFO] scrapy.core.engine: Spider closed (finished)
+2025-03-07 00:14:31 [INFO] scrapy.utils.log: Scrapy 2.12.0 started (bot: climate_tracker)
+2025-03-07 00:14:31 [INFO] scrapy.utils.log: Versions: lxml 5.3.1.0, libxml2 2.12.9, cssselect 1.2.0, parsel 1.10.0, w3lib 2.3.1, Twisted 24.11.0, Python 3.10.0 (v3.10.0:b494f5935c, Oct  4 2021, 14:59:19) [Clang 12.0.5 (clang-1205.0.22.11)], pyOpenSSL 25.0.0 (OpenSSL 3.4.1 11 Feb 2025), cryptography 44.0.2, Platform macOS-13.5-arm64-arm-64bit
+2025-03-07 00:14:31 [INFO] scrapy.addons: Enabled addons:
+[]
+2025-03-07 00:14:31 [INFO] scrapy.extensions.telnet: Telnet Password: 6b3a3e77512e3eb4
+2025-03-07 00:14:31 [INFO] scrapy.middleware: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-03-07 00:14:31 [INFO] scrapy.crawler: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'climate_tracker',
+ 'DOWNLOAD_DELAY': 3,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [403, 404],
+ 'LOG_FILE': 'logs/scrapy_log.txt',
+ 'LOG_FORMAT': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'climate_tracker.spiders',
+ 'ROBOTSTXT_OBEY': True,
+ 'SPIDER_MODULES': ['climate_tracker.spiders'],
+ 'TWISTED_REACTOR': 'twisted.internet.asyncioreactor.AsyncioSelectorReactor',
+ 'USER_AGENT': 'LSE DS205 Student Spider (GitHub: @sumayyamanji) '
+               '(+https://lse-dsi.github.io/DS205)'}
+2025-03-07 00:14:31 [INFO] scrapy.middleware: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.robotstxt.RobotsTxtMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-03-07 00:14:31 [INFO] scrapy.middleware: Enabled spider middlewares:
+['scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-03-07 00:14:31 [INFO] scrapy.middleware: Enabled item pipelines:
+[]
+2025-03-07 00:14:31 [INFO] scrapy.core.engine: Spider opened
+2025-03-07 00:14:31 [INFO] scrapy.extensions.logstats: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-03-07 00:14:31 [INFO] scrapy.extensions.telnet: Telnet console listening on 127.0.0.1:6023
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/targets/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/policies-action/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/net-zero-targets/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/assumptions/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/argentina/sources/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/targets/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/policies-action/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/2035-ndc/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/net-zero-targets/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/assumptions/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/australia/sources/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/targets/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/policies-action/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/net-zero-targets/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/assumptions/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/bhutan/sources/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/targets/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/policies-action/
+2025-03-07 00:14:31 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/brazil/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/assumptions/
+2025-03-07 00:14:32 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/argentina/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/canada/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/chile/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/china/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/colombia/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/costa-rica/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/eu/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/egypt/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/ethiopia/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/gabon/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/germany/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/india/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/indonesia/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/iran/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/2035-ndc/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/japan/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/policies-action/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/net-zero-targets/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/assumptions/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/kazakhstan/sources/
+2025-03-07 00:14:32 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/kenya/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/mexico/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/morocco/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nepal/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/new-zealand/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/nigeria/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/norway/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/peru/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/philippines/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/russian-federation/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/saudi-arabia/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/singapore/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-africa/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/south-korea/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/switzerland/sources/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/policies-action/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/2035-ndc/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/net-zero-targets/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/assumptions/
+2025-03-07 00:14:33 [INFO] root: Processing page: https://climateactiontracker.org/countries/thailand/sources/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/targets/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/policies-action/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/net-zero-targets/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/assumptions/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/gambia/sources/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/targets/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/policies-action/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/2035-ndc/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/net-zero-targets/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/assumptions/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/turkey/sources/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/targets/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/policies-action/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/2035-ndc/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/net-zero-targets/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/assumptions/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/uae/sources/
+2025-03-07 00:14:34 [INFO] root: Processing page: https://climateactiontracker.org/countries/ukraine/
+2025-03-07 00:14:38 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/bhutan/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:14:42 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/targets/>: HTTP status code is not handled or not allowed
+2025-03-07 00:14:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/
+2025-03-07 00:14:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/targets/
+2025-03-07 00:14:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/policies-action/
+2025-03-07 00:14:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/2035-ndc/
+2025-03-07 00:14:42 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/net-zero-targets/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/assumptions/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/uk/sources/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/targets/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/policies-action/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/2035-ndc/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/net-zero-targets/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/assumptions/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/usa/sources/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/targets/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/policies-action/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/2035-ndc/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/net-zero-targets/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/assumptions/
+2025-03-07 00:14:43 [INFO] root: Processing page: https://climateactiontracker.org/countries/vietnam/sources/
+2025-03-07 00:14:47 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/policies-action/>: HTTP status code is not handled or not allowed
+2025-03-07 00:14:53 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:14:59 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/net-zero-targets/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:04 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/assumptions/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:11 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gabon/sources/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:18 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/germany/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:25 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/kazakhstan/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:31 [INFO] scrapy.extensions.logstats: Crawled 288 pages (at 288 pages/min), scraped 276 items (at 276 items/min)
+2025-03-07 00:15:31 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/nepal/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:37 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/gambia/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:42 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/targets/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:50 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/policies-action/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:53 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/2035-ndc/>: HTTP status code is not handled or not allowed
+2025-03-07 00:15:58 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/net-zero-targets/>: HTTP status code is not handled or not allowed
+2025-03-07 00:16:02 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/assumptions/>: HTTP status code is not handled or not allowed
+2025-03-07 00:16:09 [INFO] scrapy.spidermiddlewares.httperror: Ignoring response <404 https://climateactiontracker.org/countries/ukraine/sources/>: HTTP status code is not handled or not allowed
+2025-03-07 00:16:09 [INFO] scrapy.core.engine: Closing spider (finished)
+2025-03-07 00:16:09 [INFO] scrapy.extensions.feedexport: Stored csv feed (276 items) in: data/structured_data.csv
+2025-03-07 00:16:09 [INFO] scrapy.extensions.feedexport: Stored csv feed (276 items) in: data/country_data.csv
+2025-03-07 00:16:09 [INFO] scrapy.extensions.feedexport: Stored json feed (276 items) in: data/unstructured_text.json
+2025-03-07 00:16:09 [INFO] scrapy.statscollectors: Dumping Scrapy stats:
+{'downloader/request_bytes': 177075,
+ 'downloader/request_count': 589,
+ 'downloader/request_method_count/GET': 589,
+ 'downloader/response_bytes': 3930276,
+ 'downloader/response_count': 589,
+ 'downloader/response_status_count/200': 277,
+ 'downloader/response_status_count/301': 294,
+ 'downloader/response_status_count/404': 18,
+ 'elapsed_time_seconds': 98.093559,
+ 'feedexport/success_count/FileFeedStorage': 3,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 3, 7, 0, 16, 9, 803526, tzinfo=datetime.timezone.utc),
+ 'httpcache/firsthand': 18,
+ 'httpcache/hit': 571,
+ 'httpcache/miss': 18,
+ 'httpcache/uncacheable': 18,
+ 'httpcompression/response_bytes': 23238764,
+ 'httpcompression/response_count': 294,
+ 'httperror/response_ignored_count': 18,
+ 'httperror/response_ignored_status_count/404': 18,
+ 'item_scraped_count': 276,
+ 'items_per_minute': None,
+ 'log_count/INFO': 308,
+ 'memusage/max': 140115968,
+ 'memusage/startup': 60932096,
+ 'response_received_count': 295,
+ 'responses_per_minute': None,
+ 'robotstxt/request_count': 1,
+ 'robotstxt/response_count': 1,
+ 'robotstxt/response_status_count/200': 1,
+ 'scheduler/dequeued': 588,
+ 'scheduler/dequeued/memory': 588,
+ 'scheduler/enqueued': 588,
+ 'scheduler/enqueued/memory': 588,
+ 'start_time': datetime.datetime(2025, 3, 7, 0, 14, 31, 709967, tzinfo=datetime.timezone.utc)}
+2025-03-07 00:16:09 [INFO] scrapy.core.engine: Spider closed (finished)
