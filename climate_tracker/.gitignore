@@ -5,3 +5,5 @@ __pycache__/
 *.pyc
 
 scraping-env/ # Ignore virtual environment
+.scrapy/
+.DS_Store
