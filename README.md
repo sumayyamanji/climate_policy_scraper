@@ -1,4 +1,4 @@
-Summative 1
+**Summative 1**
 
 https://github.com/lse-ds205/problem-set-1-ds205-2025-sumayyamanji
 
@@ -33,7 +33,7 @@ climate_tracker/
         ├── test_spider.py
         └── test_scraper.py
 
-Output  
+**Output** 
 
 Structured data: data/country_data.csv
 
@@ -42,4 +42,4 @@ Unstructured data: data/unstructured_text.json
 Country data: data/country_data.csv
 
 
-Note: Scrapy completes successfully but does not print "Finished", so the test assertion may need adjusting
+**Note:** Scrapy completes successfully but does not print "Finished", so the test assertion may need adjusting
