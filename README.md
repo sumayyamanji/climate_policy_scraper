@@ -37,6 +37,7 @@ Output Data Structured data: data/country_data.csv
 
 Unstructured data: data/unstructured_text.json
 
-Images (planned): data/media/
+Country data: data/country_data.csv
+
 
 Note: Scrapy completes successfully but does not print "Finished", so the test assertion may need adjusting
