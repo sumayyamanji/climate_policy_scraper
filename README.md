@@ -33,7 +33,9 @@ climate_tracker/
         ├── test_spider.py
         └── test_scraper.py
 
-Output Data Structured data: data/country_data.csv
+Output  
+
+Structured data: data/country_data.csv
 
 Unstructured data: data/unstructured_text.json
 
